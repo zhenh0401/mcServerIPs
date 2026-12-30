@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minecraft Server Connections</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: #e5eaf5;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #94a3b8;
+    margin-bottom: 35px;
+}
+
+.server-card {
+    background: #111d32;
+    border: 1px solid #263b59;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 18px;
+    transition: 0.2s;
+}
+
+.server-card:hover {
+    border-color: #3b82f6;
+    transform: translateY(-2px);
+}
+
+.server-title {
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.java { color: #60a5fa; }
+.voice { color: #a78bfa; }
+.bedrock { color: #4ade80; }
+
+.info {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.address {
+    font-size: 15px;
+    font-weight: bold;
+    word-break: break-all;
+    margin-bottom: 16px;
+    color: #f1f5f9;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 25px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <h1>🎮 Minecraft Server</h1>
+    <p class="subtitle">Server connection information</p>
+
+    <!-- JAVA EDITION -->
+    <div class="server-card">
+        <h2 class="server-title java">☕ Java Edition</h2>
+
+        <p class="info">Server IP</p>
+        <p class="address">atoms-legitimate.tun.ply.gg</p>
+
+        <p class="info">Port</p>
+        <p class="address">25565</p>
+
+        <button onclick="copyText('atoms-legitimate.tun.ply.gg')">
+            Copy IP
+        </button>
+    </div>
+
+    <!-- VOICE CHAT -->
+    <div class="server-card">
+        <h2 class="server-title voice">🎙️ Voice Chat</h2>
+
+        <p class="info">Server IP</p>
+        <p class="address">impairment-deter.tun.ply.gg</p>
+
+        <p class="info">Port</p>
+        <p class="address">29952</p>
+
+        <button onclick="copyText('impairment-deter.tun.ply.gg:29952')">
+            Copy Address
+        </button>
+    </div>
+
+    <!-- BEDROCK EDITION -->
+    <div class="server-card">
+        <h2 class="server-title bedrock">🟩 Bedrock Edition</h2>
+
+        <p class="info">Server IP</p>
+        <p class="address">atoms-throwaway.tun.ply.gg</p>
+
+        <p class="info">Port</p>
+        <p class="address">57288</p>
+
+        <button onclick="copyText('atoms-throwaway.tun.ply.gg:57288')">
+            Copy Address
+        </button>
+    </div>
+
+    <p class="footer">
+        Powered by Playit.gg
+    </p>
+
+</div>
+
+<script>
+function copyText(text) {
+    navigator.clipboard.writeText(text).then(() => {
+        alert("Copied: " + text);
+    }).catch(() => {
+        prompt("Copy this address:", text);
+    });
+}
+</script>
+
+</body>
+</html>
