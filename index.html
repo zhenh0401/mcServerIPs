@@ -60,7 +60,6 @@ h1 {
 }
 
 .java { color: #60a5fa; }
-.voice { color: #a78bfa; }
 .bedrock { color: #4ade80; }
 
 .info {
@@ -81,7 +80,7 @@ button {
     background: #2563eb;
     color: white;
     border: none;
-    padding: 10px 18px;
+    padding: 12px 18px;
     border-radius: 7px;
     cursor: pointer;
     font-size: 14px;
@@ -90,6 +89,19 @@ button {
 
 button:hover {
     background: #1d4ed8;
+}
+
+.edu-button {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+    background: #7c3aed;
+    font-weight: bold;
+    padding: 16px;
+}
+
+.edu-button:hover {
+    background: #6d28d9;
 }
 
 .footer {
@@ -104,42 +116,24 @@ button:hover {
 <body>
 <div class="container">
 
-    <h1>🎮 Minecraft Server</h1>
+    <h1>🎮 Minecraft Server : Geyser, zhenh</h1>
     <p class="subtitle">Server connection information</p>
 
     <!-- JAVA EDITION -->
     <div class="server-card">
-        <h2 class="server-title java">☕ Java Edition</h2>
+        <h2 class="server-title java">Minecraft Java Edition</h2>
 
         <p class="info">Server IP</p>
         <p class="address">atoms-legitimate.tun.ply.gg</p>
-
-        <p class="info">Port</p>
-        <p class="address">25565</p>
 
         <button onclick="copyText('atoms-legitimate.tun.ply.gg')">
             Copy IP
         </button>
     </div>
 
-    <!-- VOICE CHAT -->
-    <div class="server-card">
-        <h2 class="server-title voice">🎙️ Voice Chat</h2>
-
-        <p class="info">Server IP</p>
-        <p class="address">impairment-deter.tun.ply.gg</p>
-
-        <p class="info">Port</p>
-        <p class="address">29952</p>
-
-        <button onclick="copyText('impairment-deter.tun.ply.gg:29952')">
-            Copy Address
-        </button>
-    </div>
-
     <!-- BEDROCK EDITION -->
     <div class="server-card">
-        <h2 class="server-title bedrock">🟩 Bedrock Edition</h2>
+        <h2 class="server-title bedrock">Minecraft Bedrock Edition</h2>
 
         <p class="info">Server IP</p>
         <p class="address">atoms-throwaway.tun.ply.gg</p>
@@ -151,6 +145,12 @@ button:hover {
             Copy Address
         </button>
     </div>
+
+    <!-- EDUCATION EDITION BUTTON -->
+    <button class="edu-button"
+        onclick="window.location.href='https://zhenh0401.github.io/fetchEDUcode'">
+        Find Minecraft : Education Edition server IP address here
+    </button>
 
     <p class="footer">
         Powered by Playit.gg
